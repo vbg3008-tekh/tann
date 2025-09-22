@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+
+html , body {
+  
+  box-sizing: border-box;
+  font-family: monospace;
+  background-color: black;
+  color: white;
+} 
+
+/* styles.css */
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+
+.post-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+}
+
+.post-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.post-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
